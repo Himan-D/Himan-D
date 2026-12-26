@@ -1,70 +1,94 @@
+<div align="center">
+
 # Himanshu Dixit
 
-**AI Systems Researcher & Software Engineer**  
-[Email](mailto:himan@trinetralabs.ai) · [GitHub](https://github.com/Himan-D) · [LinkedIn](https://www.linkedin.com/in/him-d/)
+**Senior AI Systems & Founding Engineer**
+
+Building production agent infrastructure, deterministic CI/eval gates, and high-throughput backends.  
+<sub>Open to Founding Engineer / Technical Co-Founder roles &amp; high-impact remote USD contracts.</sub>
+
+<br />
+
+<a href="mailto:himan@trinetralabs.ai">
+  <img src="https://img.shields.io/badge/Email-himan%40trinetralabs.ai-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://www.linkedin.com/in/him-d/">
+  <img src="https://img.shields.io/badge/LinkedIn-him--d-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/Himan-D">
+  <img src="https://img.shields.io/badge/GitHub-Himan--D-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<br /><br />
+
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" />
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+
+</div>
 
 ---
 
-### About
+### Core Focus
 
-I work on systems and mathematical foundations for autonomous agents, high-throughput machine learning inference, and continuous sequence models. My research focus centers on scalable memory hierarchies for autonomous reasoning, deterministic control trajectories, and the optimization of sequence models beyond quadratic attention.
-
----
-
-### Research Interests
-
-- **Autonomous Agent Systems:** Long-horizon task planning, hierarchical memory retrieval, and runtime execution environments.
-- **High-Throughput Inference Engines:** Continuous batching, KV-cache management, and kernel optimization for large-scale language and sequence models.
-- **Continuous-Time Sequence Models:** Structured state-space models (SSMs), dynamical systems, and neural differential equations.
-- **Domain Informatics & Systems:** Graph neural networks in materials informatics and low-latency algorithmic pipelines.
+- **Autonomous Agent Infrastructure** — Hybrid graph + vector memory (`Neo4j` + `Qdrant`), deterministic trace/eval gates, and MCP tool runtimes.
+- **Deterministic DevTools & CI** — Rust CLIs, LSPs, GitHub Actions, and AST-based dependency/quality enforcement.
+- **0→1 Systems Shipping** — End-to-end architecture from low-latency `Rust`/`Go` services to `TypeScript`/`Next.js` control planes.
 
 ---
 
-### Selected Systems & Open Source
+### Selected Shipped Systems
 
-- **[agent-memory](https://github.com/Himan-D/agent-memory)**  
-  Hierarchical memory and context recall system for autonomous agent workflows with persistent vector and relational indexing.
-
-- **[deslop](https://github.com/Himan-D/deslop)**  
-  High-performance AST-based codebase inversion and dependency de-looping engine written in Rust. Detects and resolves cyclic dependencies via Feedback Arc Set minimization and interface inversion.
-
-- **[vllm](https://github.com/Himan-D/vllm)** *(Fork / Systems Tuning)*  
-  High-throughput, low-latency LLM serving engine utilizing PagedAttention and continuous batching.
-
-- **[flux](https://github.com/Himan-D/flux)**  
-  Low-latency quantitative execution pipeline and high-frequency trading architecture.
-
-- **[matgraph-cli](https://github.com/Himan-D/matgraph-cli)**  
-  Deep learning and graph neural network toolkit for structure-property prediction in materials informatics.
-
-- **[fingraph](https://github.com/Himan-D/fingraph)**  
-  Financial graph modeling engine for multi-asset correlation structures and dependency propagation.
-
-- **[apexdrive](https://github.com/Himan-D/apexdrive)**  
-  Deterministic robotics control and autonomous drive trajectory planner with geometric constraints.
-
-- **[hystersis](https://github.com/Himan-D/hystersis)** / **[hystersis-mcp](https://github.com/Himan-D/hystersis-mcp)**  
-  Autonomous execution runtime integrated with Model Context Protocol (MCP) tooling.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Himan-D/agent-memory"><strong>agent-memory</strong></a> · <code>Go</code> · <code>Neo4j</code> · <code>Qdrant</code><br />
+      <sub>Hybrid graph + vector memory backend for multi-turn autonomous agents (★7, 350+ PRs).</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Himan-D/deslop"><strong>deslop</strong></a> · <code>Rust</code> · <code>LSP</code> · <code>MCP</code><br />
+      <sub>Deterministic CI &amp; MCP architectural gate against AI-generated slop, dependency cycles, and dead code.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Himan-D/nexus-orchestrator"><strong>nexus-orchestrator</strong></a> · <code>Rust (axum)</code> · <code>Next.js</code><br />
+      <sub>Asset-centric data &amp; AI DAG orchestrator with retries, timeouts, live logs, and asset catalog.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Himan-D/hystersis-mcp"><strong>hystersis-mcp</strong></a> · <code>MCP</code> · <code>TypeScript</code><br />
+      <sub>Model Context Protocol execution runtime and tool integrations for autonomous agents.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Himan-D/cinematype"><strong>cinematype</strong></a> · <code>TypeScript</code> · <code>Whisper</code><br />
+      <sub>Creator typography kit with studio UI, Remotion/FFmpeg/CapCut plugins, and CLI.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Himan-D/matgraph-cli"><strong>matgraph-cli</strong></a> · <code>Python</code> · <code>GraphQL</code><br />
+      <sub>Deep learning &amp; GNN toolkit (CGCNN, MEGNet, M3GNet) for materials discovery and XRD simulation.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Himan-D/apexdrive"><strong>apexdrive</strong></a> · <code>Systems</code> · <code>Control</code><br />
+      <sub>Deterministic robotics control and autonomous trajectory planner with geometric constraints.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Himan-D/homebrew-tap"><strong>homebrew-tap</strong></a> · <code>Ruby</code> · <code>CLI</code><br />
+      <sub>Homebrew distribution tap for shipping <code>deslop</code> and <code>apexdrive</code> binaries.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Selected Technical Reports & Working Papers
-
-- **Hierarchical Memory Persistence and Context Retrieval in Multi-Turn Autonomous Agents**  
-  Himanshu Dixit. *Technical Report*, 2026.  
-  [[Code](https://github.com/Himan-D/agent-memory)]
-
-- **Algorithmic De-looping and Inversion of Cyclic Software Dependency Graphs**  
-  Himanshu Dixit. *Technical Report*, 2026.  
-  [[Code](https://github.com/Himan-D/deslop)]
-
-- **Continuous State-Space Formulations for Sub-Quadratic Sequence Modeling**  
-  Himanshu Dixit. *Working Paper*, 2026.
-
----
-
-### Contact & Coordinates
-
-- **Email:** [himan@trinetralabs.ai](mailto:himan@trinetralabs.ai)
-- **GitHub:** [github.com/Himan-D](https://github.com/Himan-D)
-- **LinkedIn:** [linkedin.com/in/him-d](https://www.linkedin.com/in/him-d/)
+<div align="center">
+  <sub>Shipping systems that stay deterministic under load · <a href="mailto:himan@trinetralabs.ai">himan@trinetralabs.ai</a></sub>
+</div>
