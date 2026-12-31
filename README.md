@@ -89,6 +89,25 @@ Building production agent infrastructure, deterministic CI/eval gates, and high-
 
 ---
 
+### Most Used Languages
+
+<!-- languages:start -->
+
+```
+Rust        ███████████████░░░░░░░░░   62.4%
+TypeScript  █████▏░░░░░░░░░░░░░░░░░░   21.6%
+Python      █▍░░░░░░░░░░░░░░░░░░░░░░    5.6%
+HTML        ▉░░░░░░░░░░░░░░░░░░░░░░░    3.6%
+Go          ▋░░░░░░░░░░░░░░░░░░░░░░░    2.5%
+Other       █░░░░░░░░░░░░░░░░░░░░░░░    4.3%
+```
+
+<!-- languages:end -->
+
+<sub>Share of code by bytes in my public repositories. Forks and archived repos are excluded. Identical copies count once. [Updated weekly](https://github.com/Himan-D/Himan-D/actions/workflows/languages.yml).</sub>
+
+---
+
 <div align="center">
   <sub>Shipping systems that stay deterministic under load · <a href="mailto:himan@trinetralabs.ai">himan@trinetralabs.ai</a></sub>
 </div>
