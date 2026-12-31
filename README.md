@@ -108,6 +108,26 @@ Other       █░░░░░░░░░░░░░░░░░░░░░�
 
 ---
 
+### Top Repositories by Commit Share
+
+<!-- commits:start -->
+
+| Repository | Commits | Share |
+| --- | ---: | ---: |
+| [Himan-D/agent-memory](https://github.com/Himan-D/agent-memory) | 632 | 57.3% |
+| [Himan-D/matgraph-cli](https://github.com/Himan-D/matgraph-cli) | 64 | 5.8% |
+| [Himan-D/ci-engine](https://github.com/Himan-D/ci-engine) | 51 | 4.6% |
+| [Himan-D/hystersis](https://github.com/Himan-D/hystersis) | 44 | 4.0% |
+| [Himan-D/open-agent-sdk](https://github.com/Himan-D/open-agent-sdk) | 40 | 3.6% |
+| Other | 272 | 24.7% |
+| **Total** | **1,103** | **100%** |
+
+<!-- commits:end -->
+
+<sub>My commits across all public repositories over the past 12 months. [Updated weekly](https://github.com/Himan-D/Himan-D/actions/workflows/languages.yml).</sub>
+
+---
+
 <div align="center">
   <sub>Shipping systems that stay deterministic under load · <a href="mailto:himan@trinetralabs.ai">himan@trinetralabs.ai</a></sub>
 </div>

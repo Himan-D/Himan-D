@@ -1,4 +1,4 @@
-name: Update profile languages
+name: Update profile languages and repositories
 
 on:
   schedule:
@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - name: Calculate public language shares
+      - name: Calculate public language and commit shares
         env:
           GH_TOKEN: ${{ github.token }}
         run: node .github/scripts/languages.mjs
@@ -26,5 +26,5 @@ jobs:
           if git diff --quiet -- README.md; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "docs: refresh profile language shares" -- README.md
+          git commit -m "docs: refresh language and repository shares" -- README.md
           git push
